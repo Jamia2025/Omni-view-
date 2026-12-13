@@ -1,0 +1,21 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.omniview.lite'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.omniview.lite'
+        minSdk 30
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0-baseline'
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            signingConfig signingConfigs.debug // Prototype only; replace for public releases.
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
